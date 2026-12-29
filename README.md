@@ -1,2 +1,15 @@
 # Student-Management-System
-• Developed a command-line application to create, retrieve, update, and delete student records using Java, JDBC, and MySQL. • Organized the application into Controller, Service, DAO, Database, and Model layers. • Used PreparedStatement, input validation, and exception handling for safer and more reliable database operations.
+A Java-based command-line application for managing student records using Core Java, JDBC, and MySQL. The application follows a layered architecture to separate user interaction, business logic, data access, and database connectivity.
+
+
+Features
+Add new student records
+View all student records
+Search student by ID
+Update student information
+Delete student records
+Validate student information
+Validate name, age, email, course, and phone number
+Handle invalid input and database exceptions
+Store student data permanently using MySQL
+Menu-driven command-line interface
